@@ -1,0 +1,83 @@
+[
+ {
+  "id": "E-RENT",
+  "name": "Rent",
+  "kind": "spending",
+  "monthly_limit": 1200.0,
+  "spent_nov_2026": 1200.0,
+  "balance": 1200.0,
+  "as_of": "2026-12-01"
+ },
+ {
+  "id": "E-GROC",
+  "name": "Groceries",
+  "kind": "spending",
+  "monthly_limit": 450.0,
+  "spent_nov_2026": 412.37,
+  "balance": 450.0,
+  "as_of": "2026-12-01"
+ },
+ {
+  "id": "E-DINE",
+  "name": "Dining Out",
+  "kind": "spending",
+  "monthly_limit": 150.0,
+  "spent_nov_2026": 186.4,
+  "balance": 113.6,
+  "as_of": "2026-12-01"
+ },
+ {
+  "id": "E-GAS",
+  "name": "Gas and Transit",
+  "kind": "spending",
+  "monthly_limit": 160.0,
+  "spent_nov_2026": 118.9,
+  "balance": 160.0,
+  "as_of": "2026-12-01"
+ },
+ {
+  "id": "E-UTIL",
+  "name": "Utilities",
+  "kind": "spending",
+  "monthly_limit": 230.0,
+  "spent_nov_2026": 201.12,
+  "balance": 230.0,
+  "as_of": "2026-12-01"
+ },
+ {
+  "id": "E-FUN",
+  "name": "Fun",
+  "kind": "spending",
+  "monthly_limit": 100.0,
+  "spent_nov_2026": 52.49,
+  "balance": 100.0,
+  "as_of": "2026-12-01"
+ },
+ {
+  "id": "E-EMRG",
+  "name": "Emergency Fund",
+  "kind": "savings",
+  "monthly_limit": 0.0,
+  "spent_nov_2026": 0.0,
+  "balance": 2400.0,
+  "as_of": "2026-12-01"
+ },
+ {
+  "id": "E-LAPT",
+  "name": "Laptop Fund",
+  "kind": "savings",
+  "monthly_limit": 0.0,
+  "spent_nov_2026": 0.0,
+  "balance": 620.0,
+  "as_of": "2026-12-01"
+ },
+ {
+  "id": "E-UNAS",
+  "name": "Unassigned",
+  "kind": "holding",
+  "monthly_limit": 0.0,
+  "spent_nov_2026": 0.0,
+  "balance": 310.25,
+  "as_of": "2026-12-01"
+ }
+]

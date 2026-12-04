@@ -1,0 +1,9 @@
+{
+ "request": "How much is left in my Groceries envelope?",
+ "request_only": 39,
+ "with_soul": 603,
+ "with_soul_and_tools": 1239,
+ "soul_tokens": 564,
+ "tool_spec_tokens": 636,
+ "fixed_overhead_per_call": 1200
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# runtime state and derived data, rebuilt by the README commands
+state/
+index/
+# secrets never go into the repository
+.env
+*.key
+.DS_Store

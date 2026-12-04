@@ -1,0 +1,3 @@
+# Python 3.11+ (tested with the versions below); install with: pip install -r requirements.txt
+openai==3.63.0
+pytest==9.1.1
